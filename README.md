@@ -1,6 +1,6 @@
 # Library Management System (JSP + MySQL)
 
-A complete JSP web application implementing **Group 2 – Library Management System** using JSP Directives, JavaBeans, Scriptlets/Expressions, JDBC, and Apache Tomcat.
+A complete JSP web application implementing **Library Management System** using JSP Directives, JavaBeans, Scriptlets/Expressions, JDBC, and Apache Tomcat.
 
 ---
 
